@@ -22,12 +22,12 @@
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
     "cmdk": "^1.0.0",
-    "next": "14.2.5",
-    "postcss": "^8.4.39",
+    "next": "16.5.2",
+    "postcss": "^8.5.23",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "tailwind-merge": "^2.5.2",
-    "tailwindcss": "^3.4.7",
+    "tailwindcss": "^4.3.5",
     "tailwindcss-animate": "^1.0.7"
   },
   "devDependencies": {
